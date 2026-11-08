@@ -17,5 +17,7 @@ tags:
 
 A bronze vessel with a spout, hidden beneath a crystal pane where the river water enters the [[Collapsed Crystal Conservatory]]. River water flows in and leaves pristine. With it removed, the conservatory's channels carry ordinary river water, though the gardens did not visibly suffer at once.
 
-**Status:** Taken by [[Pug DAstibar|Pug D'Astibar]], who plans to return it if no better use is found. The [[Heartstone of the Mythal]] and the Pool of Far Seeing were suggested as possibilities.
+[[Pug DAstibar|Pug D'Astibar]] took it, thinking it might help the [[Heartstone of the Mythal]], but at the start of [[Session 9 - The First Curator]] the escort agreed it should not be taken, and Pug put it back.
+
+**Status:** Returned to the Collapsed Crystal Conservatory
 **First appears:** [[Session 8 - Keeper of Memory]]

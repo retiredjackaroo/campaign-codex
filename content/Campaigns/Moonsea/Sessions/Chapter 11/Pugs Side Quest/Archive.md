@@ -60,6 +60,11 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Session 8 - Keeper of Memory|The Narrative]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 8 - Notes|Session Notes]]
 
+#### Session 9, The First Curator
+
+- [[Session 9 - The First Curator|The Narrative]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 9 - Notes|Session Notes]]
+
 ## All NPCs and Powers
 
 - [[Elminster]]
@@ -76,6 +81,8 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[The Binder of Long Memory]]
 - [[Silvanus]]
 - [[Moon Deva]]
+- [[Labelas Enoreth]]
+- [[Lady Veleth Moonvoice]]
 
 ## All Locations
 
@@ -104,6 +111,7 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Harpers]]
 - [[Knights of Myth Drannor]]
 - [[Sylvan Guard]]
+- [[Argent Ward]]
 
 ## Side Quest Cast
 
@@ -129,6 +137,9 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Ancient Seeds]]
 - [[Bronze Purifying Vessel]]
 - [[Great Way Circle Stone]]
+- [[Genealogy of the Coronals]]
+- [[Visitors Received with Honour]]
+- [[Hall of Scrolls Primer]]
 
 ## Lore and Handouts
 

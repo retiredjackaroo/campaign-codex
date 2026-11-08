@@ -24,5 +24,7 @@ The reunited escort recovered and fitted the remaining lunar discs while the [[M
 
 Before leaving for the High Mage Quarter, the escort removed one disc so that the Moonstone would wake and guard the temple in their absence. The next morning it sat quietly in its mount above a cracked, dry fountain.
 
-**Status:** Active again as a ward, with one lunar disc removed
+When the escort returned from the [[Hall of Scrolls]], the Moonstone did not rise to attack them, and they passed into the temple unopposed.
+
+**Status:** In its mount with one lunar disc removed; did not activate against the escort after the city's judgment
 **First appears:** [[Session 6 - Beneath the Same Moon]]

@@ -137,7 +137,7 @@ The party, exiled alongside Lord Hector's refugees at the Ring Islands, has been
 
 ![[Pugs side quest team.png]]
 
-**Pug's Side Quest: Keeper of Memory**: In the ruined High Mage Quarter, the escort answered the dying Heartstone of the Mythal together and slowed its decline. The Heartstone named Pug its Keeper of Memory, and a star stone revealed the pool of radiance beneath the Temple of Sehanine Moonbow.
+**Pug's Side Quest: The First Curator**: Judged by the Hall of Scrolls, which recorded Pug as a scholar and filled him with the living city's memory, the escort entered the Temple of Sehanine Moonbow. Pug saw the third Coronal crowned, and four companions' offerings at the altar opened a stair leading down. One session remains.
 
 ➡️ [[Sessions/Chapter 11/Pugs Side Quest/index|Enter Pug's Side Quest]]
 

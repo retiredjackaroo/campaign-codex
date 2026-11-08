@@ -45,4 +45,8 @@ The escort fought the [[Moon Deva]] and fitted the lunar discs to deactivate the
 
 In Session 8 the escort travelled north past the Hall of Knights and the overgrown Noble Quarter into the devastated [[High Mage Quarter]]. At its centre lies the [[Heartstone of the Mythal]], the wounded heart of the city's Mythal, where the fiends' first gates opened when the city fell. The escort's answers to the Heartstone slowed its decline and eased the city's wild magic, and it named Pug the Keeper of Memory. A star stone at [[The Shattered Observatory]] showed that the pool of radiance lies beneath the Temple of Sehanine Moonbow.
 
-**Districts visited or passed:** [[Grand Avenue]], [[Garden of Long Memory]], [[Coronals Way|Coronal's Way]], [[Moon Plaza]], [[High Mage Quarter]]. Also named by the GM: the Hall of Knights, the [[House of Song]], the Market of Many Peoples, the [[Hall of Scrolls]] and the Noble Quarter.
+## The Hall of Scrolls and the Temple
+
+In Session 9 the escort passed two great craters at the north of the city, said to be where the three imprisoned fiends fell when they were released, and entered the [[Hall of Scrolls]]. There the city recorded Pug as a scholar and showed him an hour of its living memory, including the third Coronal's [[Argent Ward]] being sworn. With the city's judgment given, they entered the [[Temple of Sehanine Moonbow]], where Pug saw the third Coronal crowned, and their offerings at the altar opened a stair leading beneath it.
+
+**Districts visited or passed:** [[Grand Avenue]], [[Garden of Long Memory]], [[Coronals Way|Coronal's Way]], [[Moon Plaza]], [[High Mage Quarter]], [[Hall of Scrolls]], [[Temple of Sehanine Moonbow]]. Also named by the GM: the Hall of Knights, the [[House of Song]], the Market of Many Peoples and the Noble Quarter.

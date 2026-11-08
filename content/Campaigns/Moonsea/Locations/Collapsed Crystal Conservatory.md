@@ -24,4 +24,8 @@ Channels in the floor carry clear water diverted from the river. A central grove
 - Ripper found a stone cabinet holding [[Ancient Seeds]], now carried by Herschel.
 - Pug removed the [[Bronze Purifying Vessel]] that cleaned the conservatory's water; the channels now carry ordinary river water. He intends to return it if no better use emerges.
 
+## Session 9, The First Curator
+
+- Pug returned the purifying vessel before leaving the quarter, and drew a vial of the conservatory's stream water as a component for one of Denlor's spells.
+
 **First appears:** [[Session 8 - Keeper of Memory]]

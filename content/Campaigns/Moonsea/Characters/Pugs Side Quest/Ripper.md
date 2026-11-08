@@ -79,3 +79,12 @@ When whatever she encountered beneath [[Myth Drannor]] takes hold, Ripper's form
 - Answered the [[Heartstone of the Mythal]] by trying to understand what it wanted, and sensed it wished neither to end nor be restored, only to be understood.
 - Found the seed cabinet at the [[Collapsed Crystal Conservatory]] and gave the [[Ancient Seeds]] to Herschel to preserve.
 - Linked the conservatory's non-competing plants to the Great Way Circle's virtues.
+
+## Session 9, The First Curator
+
+- Offered to steal the purifying vessel for Pug; it was returned instead.
+- Climbed to the Hall of Scrolls' high doors from Mar's hooves, checked both for traps and used her thieves'-tools mirror to look for ghosts. Pulled Mar up with her whip: “Nothing weird in here, but there's plenty of stars.”
+- Asked the map room's watching stars, “And what are we looking for, Mr Ghost?”
+- Picked up a cursed brass instrument that became snakes on her arm (8 psychic damage), screamed, swore and flung it away: “That was super cursed. Don't touch that.”
+- Opened the vault of alcoves after fumbling her mirror. Searched the temple's prayer alcoves.
+- Offered Sacrifice at the altar, cutting her arm with her shortsword and letting her blood drip into the bowl.

@@ -51,3 +51,12 @@ Ocreata wears ancient, torn armour and fights with a glaive. Long survival in th
 - Recalled the [[Collapsed Crystal Conservatory]] as one of Tel'Mythar's most beloved institutions, and objected to removing its purifying vessel.
 - Came to understand what Myth Drannor lost before its fall: nobles and archmages pursuing their own power, and Knights so sure of victory that the people were left unprotected.
 - Volunteered to embody the virtue of Return, “because I'm stuck here.”
+
+## Session 9, The First Curator
+
+- Warned the escort, as vaguely as he could, about the city's districts: a reality-warping presence in the Market of Many Peoples, a banshee in the [[House of Song]] (the only song he has heard in centuries), the Noble Quarter's creepiness, a general's ghost in the Hall of Knights and guardians in the [[Hall of Scrolls]].
+- Refused to go near the fiends' craters.
+- Led the escort into the Hall of Scrolls, which he believes is haunted, and jumped a foot in the air when a book slammed shut somewhere unseen. Translated its Espruar inscriptions and read the title of [[Visitors Received with Honour]] after Morwyn could not.
+- Recalled, with the help of his past lives, the day the last Coronal ascended: a young Coronal largely ruled by his uncle, a traditionalist priest of the Academy of High Magic who closed certain ranks to all but true High Elves of Cormanthor. Likened his memory to water held in cupped hands.
+- Warned Pug against becoming the Hall's curator: “Don't do it. It's great for the first three centuries, but…” Kept Pug watered and mopped his brow during an hour of automatic writing, and was recorded in it as a younger mid-ranking guard grumbling about missing the festival.
+- Let Pug enter the temple first (“After you, Keeper of Memory”), then offered Duty at the altar, renewing the vows he once failed and swearing to get it right this time.

@@ -89,3 +89,10 @@ The Knights, Sylvan Guard and outpost elves have their own long history together
 - Answered the [[Heartstone of the Mythal]] by stringing his lute and singing, not to heal it but to comfort it and honour the Mythal's memory. His song completed the escort's answer.
 - Suggested Pug keep Myth Drannor's memory in a song; Ripper proposed Pug write it down for Morwyn to adapt into a song or play.
 - Noted in passing: [[The Great Way Circle]] bears the sigil of Semberholme, the city named in his own background.
+
+## Session 9, The First Curator
+
+- Proposed the [[Hall of Scrolls]] as the next destination, and took a tourist's look at the fiends' twin craters with Pug.
+- Joined the map room out of boredom.
+- Tried to read the book that appeared on the vault's lectern and established that it was a book. When he went to sign [[Visitors Received with Honour]], it slammed shut, every lectern turned on him, and a voice said, “The curators are absent, but duty remains.” He declared the book racist against elves.
+- Slept, loudly, through Pug's lecture, his hour of automatic writing and most of the temple, and was still asleep when the stair opened beneath the altar.

@@ -74,3 +74,12 @@ One of the Sylvan folk, Mar usually works as a guide, helping others navigate th
 - Helped Pug read the star charts at [[The Shattered Observatory]], identified its meridian pillar, and recognised that the [[Polished Black Stone]] shows the skies over Myth Drannor at another time.
 - Answered the [[Heartstone of the Mythal]] by speaking of her guardianship, then redirected the river streams the crater had cut off so that water reaches the Heartstone again.
 - Spotted the sigils of Semberholme and Tangled Trees in [[The Great Way Circle]] with Herschel.
+
+## Session 9, The First Curator
+
+- Asked Pug to put the purifying vessel back.
+- Boosted Ripper to the Hall of Scrolls' high door on her raised hooves.
+- Recognised the map room's ceiling as a living sky powered by the Mythal. Touched the map, held her ground when its stars became watching scholars, and kept her hand on it, reasoning that maps also record where people have been.
+- Opened the silverwood cabinet by declaring that she sought nothing for herself, revealing the children's primers. Asked Pug to teach them something.
+- Found the faded inscription on the temple altar's centre bowl with a natural 20, and read it: _What you seek cannot be taken. It must be offered._
+- Offered Wisdom at the altar: “I swear an oath to speak of the knowledge of this place, to pass its learning on to others.”

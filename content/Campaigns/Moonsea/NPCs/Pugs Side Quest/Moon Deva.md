@@ -26,5 +26,7 @@ The guardian is a manifestation of Myth Drannor's damaged but still-living Mytha
 
 Pug broke its Wall of Force with repeated Magic Missiles, after which the deva used moonlight bindings, rushing tides, gusts, an earthen grasp and a Gravity Sinkhole to keep the escort away from the fountain. Once all eight lunar discs were fitted, it warned that the dormant Moonstone had left it as the temple's sole and weakened defence.
 
-**Status:** Active but weakened; the last guardian barring entry to the [[Temple of Sehanine Moonbow]] until the city judges the party worthy
+After the escort passed the city's third judgment in the [[Hall of Scrolls]], they returned to find the deva nowhere to be seen and the way into the temple open.
+
+**Status:** Not seen since the escort's judgment; no longer barring the [[Temple of Sehanine Moonbow]]
 **First appears:** [[Session 6 - Beneath the Same Moon]]

@@ -7,7 +7,7 @@ aliases:
 tags:
   - pc
   - party
-status: In Myth Drannor; Keeper of Memory, still seeking the city's judgment
+status: In Myth Drannor; Keeper of Memory, judged by the city and about to descend beneath the Temple of Sehanine Moonbow
 dg-publish: true
 publish: true
 ---
@@ -16,7 +16,7 @@ publish: true
 
 A wizard who worked at [[Mantors Library|Mantor's Library]] under [[Cassra Brandywine]]. He stayed behind in [[Phlan]] when the main party departed, then his personal business carried him through Shadowdale and physically into [[Myth Drannor]] with a separate escort. Currently level 7.
 
-**Status:** In Myth Drannor's High Mage Quarter; named Keeper of Memory by the Heartstone of the Mythal, but not yet admitted to the temple<br>
+**Status:** In Myth Drannor's Temple of Sehanine Moonbow; Keeper of Memory, judged by the city, at the top of the stair beneath the altar<br>
 **First appears:** [[Chapter 11 - Episode 1 - Session 1 The Silver Pyramid]]
 
 ## Side quest: escort to Myth Drannor
@@ -79,3 +79,15 @@ Pug's "personal business" turned out to involve [[Elminster]] and [[Shadowdale]]
 - Asked the [[Heartstone of the Mythal]] what it needed to be well again and offered it his magic. At the end of the escort's answers, its roots curled around his feet, it named him the **Keeper of Memory**, and he accepted the title aloud.
 - Took a [[Great Way Circle Stone]] and the [[Bronze Purifying Vessel]]. He is collecting components for a set of Denlor's half-completed spells: stones from three teleportation circles, a book from a deceased scholar and water from a fountain in a Mythal city.
 - Believes hubris brought Myth Drannor down, and wonders whether the third Coronal was part of it.
+
+### Session 9, The First Curator
+
+- Returned the [[Bronze Purifying Vessel]] to the conservatory at the escort's urging, keeping a vial of its stream water as the Mythal-city water one of Denlor's spells requires. Still needs two more teleportation-circle stones and, he warned the escort, a giant eagle's feather.
+- Inspected the fiends' twin craters with Morwyn and found tracks, but nothing to explain the devastation.
+- On entering the [[Hall of Scrolls]], saw its archivists preparing the third Coronal's investiture; one met his eyes and smiled. Identified the floor mural of [[Labelas Enoreth]] with Ocreata's help.
+- Read the map room's table and followed its light down beneath the [[Temple of Sehanine Moonbow]].
+- Opened the [[Genealogy of the Coronals]] and found pages missing from the third Coronal's entry. Read a broken tablet of the oath sworn by Sehanine's priests.
+- Kept a [[Hall of Scrolls Primer|primer]] for his notes. At the lectern, [[Visitors Received with Honour]] wrote his name as a scholar, and he sensed the Hall had perhaps found the first curator of a new age. Resolved to record Myth Drannor and carry its lessons back to the world.
+- Wrote for an hour as the city's living memory flowed through his Wizardly Quill, seeing [[Lady Veleth Moonvoice]] preparing the Coronal's canticle and the [[Argent Ward]] being sworn. His mind went blank whenever he thought of the temple.
+- Crossed into the temple first and saw the third Coronal crowned, then vanish behind the altar with the Argent Ward.
+- Offered Memory at the altar: “I promise to keep the memory of this place, to document what has happened, and to tell the world the lessons learned.” A stair opened beneath it.

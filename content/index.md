@@ -69,8 +69,8 @@ tags:
       <span class="resume-card__art" role="img" aria-label="Pug and his companions on the road to Myth Drannor"></span>
       <span class="resume-card__body">
         <span class="resume-grid__campaign">Moonsea side quest</span>
-        <strong>Keeper of Memory</strong>
-        <span>In the ruined High Mage Quarter, the dying Heartstone of the Mythal has named Pug its Keeper of Memory.</span>
+        <strong>The First Curator</strong>
+        <span>Judged by the Hall of Scrolls, the escort has entered the Temple of Sehanine Moonbow and opened a stair beneath its altar.</span>
       </span>
     </a>
 <!-- continue-story:end -->
