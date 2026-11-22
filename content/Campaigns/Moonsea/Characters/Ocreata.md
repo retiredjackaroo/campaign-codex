@@ -60,3 +60,10 @@ Ocreata wears ancient, torn armour and fights with a glaive. Long survival in th
 - Recalled, with the help of his past lives, the day the last Coronal ascended: a young Coronal largely ruled by his uncle, a traditionalist priest of the Academy of High Magic who closed certain ranks to all but true High Elves of Cormanthor. Likened his memory to water held in cupped hands.
 - Warned Pug against becoming the Hall's curator: “Don't do it. It's great for the first three centuries, but…” Kept Pug watered and mopped his brow during an hour of automatic writing, and was recorded in it as a younger mid-ranking guard grumbling about missing the festival.
 - Let Pug enter the temple first (“After you, Keeper of Memory”), then offered Duty at the altar, renewing the vows he once failed and swearing to get it right this time.
+
+## Session 10, The Last Watch
+
+- Identified the 24 spectral knights as the [[Argent Ward]] and kept the all-night vigil in the [[Crypt of the Argent Ward]].
+- At the [[Pool of Radiance]], stood guard over Pug and walked up with him. Threw javelins at [[Othdrus the Blighted]]: one bounced off, one crit into its mouth for 15 and slowed it. Used his new feature to reroll a failed Wisdom save against an eye ray.
+- Took 28 from the beholder's corruption ray and could not heal until after his next turn. Threw a crowbar and missed by ten feet. Was jumped with Mar's Jump spell.
+- Joked that he would not defend Morwyn's music.

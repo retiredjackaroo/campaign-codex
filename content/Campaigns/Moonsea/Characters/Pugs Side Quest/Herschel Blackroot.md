@@ -71,3 +71,9 @@ Character concept based on Jackson Lamb (the fictional Slough House spymaster). 
 - Answered the Heartstone first, “We wish to repair the damage,” then sent his spores into the crystal and learned that it had kept the city whole and that mending it is beyond him.
 - Read the runes of [[The Great Way Circle]] and identified its seven principles of travel.
 - Collected cuttings at the [[Collapsed Crystal Conservatory]], took charge of its unidentifiable [[Ancient Seeds]], and noticed that none of its plants compete with one another.
+
+## Session 10, The Last Watch
+
+- Knelt in the vigil beside Pug and slept in the [[Crypt of the Argent Ward]]. Went up one level.
+- Against [[Othdrus the Blighted]]: Fog Cloud over the pool, then Grasping Vine to drag it out of the air, and Chill Touch to stop it healing. Passed a petrifying ray.
+- Looked for fungus around the pool and wanted to raise corpses out of habit; found none.

@@ -137,7 +137,7 @@ The party, exiled alongside Lord Hector's refugees at the Ring Islands, has been
 
 ![[Pugs side quest team.png]]
 
-**Pug's Side Quest: The First Curator**: Judged by the Hall of Scrolls, which recorded Pug as a scholar and filled him with the living city's memory, the escort entered the Temple of Sehanine Moonbow. Pug saw the third Coronal crowned, and four companions' offerings at the altar opened a stair leading down. One session remains.
+**Pug's Side Quest: The Last Watch**: The escort kept the Argent Ward's all-night vigil beneath the temple, and Pug accepted the burden of remembrance from the three Coronals at the Moonstone Door. At the Pool of Radiance a blighted beholder attacked while he filled the vials, and the fight is still under way. The GM expects it to be the final session.
 
 ➡️ [[Sessions/Chapter 11/Pugs Side Quest/index|Enter Pug's Side Quest]]
 

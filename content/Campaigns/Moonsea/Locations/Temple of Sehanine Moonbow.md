@@ -4,7 +4,7 @@ aliases:
   - Temple of Sehanine Moonbow
   - Sehanine Moonbow's temple
 created: 2026-09-13T23:37:42.000+10:00
-modified: 2026-11-08T23:30:00.000+11:00
+modified: 2026-11-22T23:30:00.000+11:00
 tags:
   - location
   - temple
@@ -38,5 +38,9 @@ Around the altar sit twelve shallow bowls inscribed Duty, Wisdom, Compassion, Ju
 - Crossing the threshold, Pug saw the third Coronal's coronation: the high priestess lifted the circlet from his brow and said, “A ruler wears a crown. A true servant bears its trust. Remember always which this is.” The Coronal and the twelve knights of the [[Argent Ward]] then passed behind the altar and vanished through the stone.
 - Ocreata offered Duty, Ripper her blood to Sacrifice, Mar an oath to Wisdom and Pug a promise to Memory. The statue lowered her gaze, the altar turned and slid aside, and a stair leading down was revealed.
 
-**Status:** Entered; a stair beneath the altar lies open
+## Session 10, The Last Watch
+
+- The stair beneath the altar leads to the [[Crypt of the Argent Ward]], then to [[The Moonstone Door]] and the [[Pool of Radiance]].
+
+**Status:** Entered; the stair beneath the altar leads to the crypt and the pool
 **First appears:** [[Session 6 - Beneath the Same Moon]]

@@ -83,3 +83,9 @@ One of the Sylvan folk, Mar usually works as a guide, helping others navigate th
 - Opened the silverwood cabinet by declaring that she sought nothing for herself, revealing the children's primers. Asked Pug to teach them something.
 - Found the faded inscription on the temple altar's centre bowl with a natural 20, and read it: _What you seek cannot be taken. It must be offered._
 - Offered Wisdom at the altar: “I swear an oath to speak of the knowledge of this place, to pass its learning on to others.”
+
+## Session 10, The Last Watch
+
+- Played by Pug's player as an NPC because her own player was away. Reached her new level at the end of the vigil.
+- Against [[Othdrus the Blighted]]: starry archer and Guiding Bolt, Jump on Ocreata, and resisted a Maddening Reflection by holding her will while the stars shone through the dark.
+- Her player noted this is likely her last session.

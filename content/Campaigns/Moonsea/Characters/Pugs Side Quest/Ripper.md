@@ -88,3 +88,9 @@ When whatever she encountered beneath [[Myth Drannor]] takes hold, Ripper's form
 - Picked up a cursed brass instrument that became snakes on her arm (8 psychic damage), screamed, swore and flung it away: “That was super cursed. Don't touch that.”
 - Opened the vault of alcoves after fumbling her mirror. Searched the temple's prayer alcoves.
 - Offered Sacrifice at the altar, cutting her arm with her shortsword and letting her blood drip into the bowl.
+
+## Session 10, The Last Watch
+
+- Sang badly and loudly to try to hurry the vigil, then took the long rest.
+- At the [[Pool of Radiance]], checked the water for monsters and the statues for traps; found them lifelike and holy. Took the Moonfire ray for 21 against [[Othdrus the Blighted]], cast Conjure Animals as eye-pecking flocks, and later Jump to land on its forehead and stab it.
+- Held on to an eyestalk through a telekinesis ray as the beholder dragged her across the chamber.

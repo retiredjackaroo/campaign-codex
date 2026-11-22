@@ -65,6 +65,11 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Session 9 - The First Curator|The Narrative]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 9 - Notes|Session Notes]]
 
+#### Session 10, The Last Watch
+
+- [[Session 10 - The Last Watch|The Narrative]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - Notes|Session Notes]]
+
 ## All NPCs and Powers
 
 - [[Elminster]]
@@ -83,6 +88,8 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Moon Deva]]
 - [[Labelas Enoreth]]
 - [[Lady Veleth Moonvoice]]
+- [[Othdrus the Blighted]]
+- [[The Three Coronals]]
 
 ## All Locations
 
@@ -105,6 +112,9 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[The Shattered Observatory]]
 - [[The Great Way Circle]]
 - [[Collapsed Crystal Conservatory]]
+- [[Crypt of the Argent Ward]]
+- [[The Moonstone Door]]
+- [[Pool of Radiance]]
 
 ## All Factions
 

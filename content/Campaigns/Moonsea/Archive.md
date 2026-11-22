@@ -37,6 +37,10 @@ The complete cumulative record for the campaign: every session, every NPC, every
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 7 - Notes|Session 7 - Notes]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 8 - Keeper of Memory|Session 8 - Keeper of Memory]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 8 - Notes|Session 8 - Notes]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 9 - The First Curator|Session 9 - The First Curator]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 9 - Notes|Session 9 - Notes]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - The Last Watch|Session 10 - The Last Watch]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - Notes|Session 10 - Notes]]
 
 Full side-quest record: [[Sessions/Chapter 11/Pugs Side Quest/Archive|Pug's Side Quest Archive]]
 

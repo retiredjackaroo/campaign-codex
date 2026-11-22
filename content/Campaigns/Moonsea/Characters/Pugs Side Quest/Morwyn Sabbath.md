@@ -96,3 +96,9 @@ The Knights, Sylvan Guard and outpost elves have their own long history together
 - Joined the map room out of boredom.
 - Tried to read the book that appeared on the vault's lectern and established that it was a book. When he went to sign [[Visitors Received with Honour]], it slammed shut, every lectern turned on him, and a voice said, “The curators are absent, but duty remains.” He declared the book racist against elves.
 - Slept, loudly, through Pug's lecture, his hour of automatic writing and most of the temple, and was still asleep when the stair opened beneath the altar.
+
+## Session 10, The Last Watch
+
+- Said he did not like underground places, sketched the spectral knights, and slept through part of the vigil.
+- Wanted to touch the pool because he had been told not to; Ocreata moved him back. Strummed his lute at the pool and drew [[Othdrus the Blighted]], which told him to stop.
+- Was levitated over the pool by a ray, caught by Pug's disk, and cast Yolande's Regal Presence.

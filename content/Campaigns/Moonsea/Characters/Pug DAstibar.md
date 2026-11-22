@@ -7,7 +7,7 @@ aliases:
 tags:
   - pc
   - party
-status: In Myth Drannor; Keeper of Memory, judged by the city and about to descend beneath the Temple of Sehanine Moonbow
+status: In Myth Drannor; Keeper of Memory, fighting a blighted beholder at the Pool of Radiance beneath the temple
 dg-publish: true
 publish: true
 ---
@@ -16,7 +16,7 @@ publish: true
 
 A wizard who worked at [[Mantors Library|Mantor's Library]] under [[Cassra Brandywine]]. He stayed behind in [[Phlan]] when the main party departed, then his personal business carried him through Shadowdale and physically into [[Myth Drannor]] with a separate escort. Currently level 7.
 
-**Status:** In Myth Drannor's Temple of Sehanine Moonbow; Keeper of Memory, judged by the city, at the top of the stair beneath the altar<br>
+**Status:** In Myth Drannor at the Pool of Radiance beneath the Temple of Sehanine Moonbow; Keeper of Memory, in a fight with Othdrus the Blighted<br>
 **First appears:** [[Chapter 11 - Episode 1 - Session 1 The Silver Pyramid]]
 
 ## Side quest: escort to Myth Drannor
@@ -91,3 +91,10 @@ Pug's "personal business" turned out to involve [[Elminster]] and [[Shadowdale]]
 - Wrote for an hour as the city's living memory flowed through his Wizardly Quill, seeing [[Lady Veleth Moonvoice]] preparing the Coronal's canticle and the [[Argent Ward]] being sworn. His mind went blank whenever he thought of the temple.
 - Crossed into the temple first and saw the third Coronal crowned, then vanish behind the altar with the Argent Ward.
 - Offered Memory at the altar: “I promise to keep the memory of this place, to document what has happened, and to tell the world the lessons learned.” A stair opened beneath it.
+
+### Session 10, The Last Watch
+
+- Saw the third Coronal's vigil in the [[Crypt of the Argent Ward]] and answered his words, “They still remember us,” with “You are still remembered.”
+- Accepted the burden of remembrance from [[The Three Coronals]] at [[The Moonstone Door]]: to preserve and teach, not rule or command, and to stand with the Coronals' watch if another darkness rises.
+- At the [[Pool of Radiance]], told the party the water is liquefied magic and began filling the [[Crystal Vials]] with Elminster's tongs.
+- Against [[Othdrus the Blighted]]: cast Tensor's Floating Disk under the levitating Morwyn, summoned the spectre of [[Denlor]], threw Melf's Minute Meteors for 12 and was thrown to the floor by a gravity beam. Learned Haste in the level-up.
