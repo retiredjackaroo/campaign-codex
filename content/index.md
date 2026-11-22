@@ -69,8 +69,8 @@ tags:
       <span class="resume-card__art" role="img" aria-label="Pug and his companions on the road to Myth Drannor"></span>
       <span class="resume-card__body">
         <span class="resume-grid__campaign">Moonsea side quest</span>
-        <strong>The First Curator</strong>
-        <span>Judged by the Hall of Scrolls, the escort has entered the Temple of Sehanine Moonbow and opened a stair beneath its altar.</span>
+        <strong>The Last Watch</strong>
+        <span>Pug has accepted the burden of remembrance, and a blighted beholder now attacks at the Pool of Radiance.</span>
       </span>
     </a>
 <!-- continue-story:end -->
