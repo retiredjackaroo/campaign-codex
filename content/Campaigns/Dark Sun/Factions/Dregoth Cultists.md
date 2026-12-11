@@ -31,3 +31,7 @@ Their sermon, the Sermon of the Crucible Truth, teaches that suffering is the la
 ## Session 12
 
 The DM clarified that there was never a person named Dregoth in Raam. The cult takes its name from what it follows: a severe, conservative strain of the old sorcerer-king creed, which calls Dregoth "the Reborn" and "the Returned". Crude shrines of stone and clay, idols warped into dragon-like shapes, now stand openly in Raam's open spaces. Robed acolytes preach in the avenues, promising salvation to the faithful and retribution to the disobedient, and converts swell the Templar patrols. The cult preaches to the slum labour gangs morning and night. Its message is that the city must be rebuilt in readiness for the "Voice of Dregoth" to speak, as the sign that Dregoth has accepted Raam. The city will then be restored on a holy day, Restoration Day, sanctified by the sacrifice of [[Korno]]. No one the party has met knows what the Voice of Dregoth is. See [[Campaigns/Dark Sun/Sessions/Act II/Session 12/Session 12 - Notes|Session 12 - Notes]].
+
+## Session 13
+
+Two clerics guarded the dig at the [[Gulbadan Estate]]. Under heavy black robes and bronze masks they were withered, grey and skeletal, with long beaked, draconic faces, and each turned to dust when killed, like the creatures from the party's first-mission cave. One cast Blindness on [[Anselem]]. A Detect Magic found one mask shattered and the other with a faint, fading transmutation aura. See [[Campaigns/Dark Sun/Sessions/Act III/Session 13/Session 13 - Notes|Session 13 - Notes]].

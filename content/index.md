@@ -61,8 +61,8 @@ tags:
       <span class="resume-card__art" role="img" aria-label="The Born Under a Dark Sun adventuring party"></span>
       <span class="resume-card__body">
         <span class="resume-grid__campaign">Dark Sun</span>
-        <strong>The Master's Bargain</strong>
-        <span>Master Avariah wants the Gulbadan secret before Korno. Salt has stayed below, and the party is back in Raam with Korno's last captain ready to stage a diversion.</span>
+        <strong>Home Sweet Home</strong>
+        <span>The party cut through the Templars guarding the ruined Gulbadan Estate and entered the manor, where a woken Templar officer has fled into the basement.</span>
       </span>
     </a>
     <a class="resume-card resume-card--pug" href="./campaigns/moonsea/sessions/chapter-11/pugs-side-quest/" aria-label="Continue Pug's Side Quest">

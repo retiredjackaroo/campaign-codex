@@ -31,6 +31,8 @@ The complete cumulative record for the campaign: every session, every NPC, every
 - [[Campaigns/Dark Sun/Sessions/Act II/Session 11/Session 11 - Notes|Session 11 - Notes]]
 - [[Campaigns/Dark Sun/Sessions/Act II/Session 12/Session 12 - Narrative|Session 12 - Narrative]]
 - [[Campaigns/Dark Sun/Sessions/Act II/Session 12/Session 12 - Notes|Session 12 - Notes]]
+- [[Campaigns/Dark Sun/Sessions/Act III/Session 13/Session 13 - Narrative|Session 13 - Narrative]]
+- [[Campaigns/Dark Sun/Sessions/Act III/Session 13/Session 13 - Notes|Session 13 - Notes]]
 
 ## All NPCs
 
