@@ -24,7 +24,9 @@ It speaks with contempt to its targets (“annoying little dark elf”, “creep
 
 Its legendary actions and rays include a mind-overwhelming projection, a telekinetic hold, a disintegration ray, a moonfire ray, a ray that blacks out the moon in a target's mind, a corruption ray, a gravity beam and a petrifying ray. It resists Faerie Fire and other single-save spells with legendary resistance.
 
-The party slowed it with a javelin, dropped it to the floor with Grasping Vine and cut it with Ripper's blades, but the fight was unfinished at the end of [[Session 10 - The Last Watch]].
+The party slowed it with a javelin, dropped it to the floor with Grasping Vine and cut it with Ripper's blades. In [[Session 11 - The Steward of Myth Drannor]] it floated back into the air and was killed after two polymorphed Tyrannosaurus rexes (Ocreata and Ripper) dragged it down and tore it apart, and Herschel drove a blow into its brain.
 
-**Status:** Alive and fighting at the back of the Pool of Radiance
+Before it died it told Herschel's eagle that it had been in the chamber for seven centuries, bothering no one, that an earlier group had made a deal with it and fed it kobolds, and that the spirit that had been in the pool was no longer there: “The others came and moved it.” Elminster later called it a foul and disgusting creature.
+
+**Status:** Slain at the Pool of Radiance
 **First appears:** [[Session 10 - The Last Watch]]

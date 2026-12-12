@@ -77,3 +77,10 @@ Character concept based on Jackson Lamb (the fictional Slough House spymaster). 
 - Knelt in the vigil beside Pug and slept in the [[Crypt of the Argent Ward]]. Went up one level.
 - Against [[Othdrus the Blighted]]: Fog Cloud over the pool, then Grasping Vine to drag it out of the air, and Chill Touch to stop it healing. Passed a petrifying ray.
 - Looked for fungus around the pool and wanted to raise corpses out of habit; found none.
+
+## Session 11, The Steward of Myth Drannor
+
+- Cast Blight at 4th level (14 necrotic), Blindness/Deafness (the beholder rolled a natural 20) and Chill Touch (12 necrotic). Was bitten at by the beholder, which rolled a natural 1 and bit its own tongue.
+- Wild Shaped into a giant eagle, flew to the gap beneath the ceiling and hovered above Othdrus while it spoke. Rolled a natural 20 on a Dexterity save against its disintegration ray and took 21.
+- Returned to elf form on its head and struck the killing blow: his Shillelagh staff lodged in its face, and the GM narrated him driving his cordyceps down into its brain.
+- Wet himself laughing at Ocreata's roar.

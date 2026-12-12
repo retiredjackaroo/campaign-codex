@@ -6,7 +6,7 @@ tags:
   - pc
   - side-quest
   - pugs-side-quest
-status: Alive; in the High Mage Quarter
+status: Alive; at Elminster's tower in Shadowdale
 dg-publish: true
 publish: true
 ---
@@ -18,7 +18,7 @@ A Half-Elf Hollow Warden Ranger, played by [[Lavinia Zafir]]'s player as a secon
 
 A former bandit captain who once terrorised the lands around these parts with her crew of brigands. After poking her nose too deeply into [[Myth Drannor]]'s secrets, she experienced an unknown horror, then was defeated and caught by the [[Knights of Myth Drannor]]. Forever changed, she now reluctantly works with what she considers the overly stuck-up Knights against greater threats to Myth Drannor, determined to keep what is buried deep within secret and safe.
 
-**Status:** Alive; exploring the [[High Mage Quarter]] with the escort
+**Status:** Alive; at [[Elminster]]'s tower in [[Shadowdale]] with the escort
 **First appears:** [[Session 1 - Escort to Myth Drannor - Narrative]]
 
 ## Alter Ego
@@ -94,3 +94,9 @@ When whatever she encountered beneath [[Myth Drannor]] takes hold, Ripper's form
 - Sang badly and loudly to try to hurry the vigil, then took the long rest.
 - At the [[Pool of Radiance]], checked the water for monsters and the statues for traps; found them lifelike and holy. Took the Moonfire ray for 21 against [[Othdrus the Blighted]], cast Conjure Animals as eye-pecking flocks, and later Jump to land on its forehead and stab it.
 - Held on to an eyestalk through a telekinesis ray as the beholder dragged her across the chamber.
+
+## Session 11, The Steward of Myth Drannor
+
+- Hunter's Mark, Magic Weapon and Prowling Retribution against [[Othdrus the Blighted]], stabbing for 10 and 14 and healing herself with Hungering Might. Climbed back on to the beholder over the back of Ocreata's T. rex.
+- Thrown 30 feet by a gravity beam, then disintegrated for 45 force damage: all her non-magical gear turned to dust, though her sword and armour survived. Mar healed her.
+- Polymorphed by Pug into a Tyrannosaurus rex and tore half the beholder's face off.

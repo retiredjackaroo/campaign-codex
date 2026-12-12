@@ -16,6 +16,8 @@ An old wizard who keeps a tower in [[Shadowdale]]. Met [[Pug DAstibar|Pug D'Asti
 **Status:** At his tower in Shadowdale
 **First appears:** [[Session 1 - Escort to Myth Drannor - Narrative]]
 
+In [[Session 11 - The Steward of Myth Drannor]] he took the filled vials from the returning escort, plied them with tea and cake for hours of storytelling, and played a joke on them with a fake Netherese incantation. His examination found the water ordinary, and he told Pug that what the escort brought back was the memory of the people of Myth Drannor. After Pug's vision of the moon pool he sent him away to warn [[Phlan]].
+
 ## Realms Lore
 
 Full name Elminster Aumar, known across Faerûn as the Sage of Shadowdale or simply the Old Mage. Born a shepherd boy in the long-destroyed realm of Athalantar, he lost his family and village to a tyrannical magelord as a young man, a loss that set him on the path to becoming a wizard in the first place. Centuries later he's one of the most powerful spellcasters alive, and the favoured Chosen of Mystra, the goddess of magic, which is a large part of why he hasn't aged out of existence yet.

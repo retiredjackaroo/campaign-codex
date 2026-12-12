@@ -69,8 +69,8 @@ tags:
       <span class="resume-card__art" role="img" aria-label="Pug and his companions on the road to Myth Drannor"></span>
       <span class="resume-card__body">
         <span class="resume-grid__campaign">Moonsea side quest</span>
-        <strong>The Last Watch</strong>
-        <span>Pug has accepted the burden of remembrance, and a blighted beholder now attacks at the Pool of Radiance.</span>
+        <strong>The Steward of Myth Drannor</strong>
+        <span>Othdrus the Blighted is dead, Pug is the Steward of Myth Drannor, and he has gone to warn Phlan that Tyranthraxus is stirring.</span>
       </span>
     </a>
 <!-- continue-story:end -->

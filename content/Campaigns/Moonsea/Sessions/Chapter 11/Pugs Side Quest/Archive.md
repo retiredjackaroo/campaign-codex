@@ -70,6 +70,11 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Session 10 - The Last Watch|The Narrative]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - Notes|Session Notes]]
 
+#### Session 11, The Steward of Myth Drannor
+
+- [[Session 11 - The Steward of Myth Drannor|The Narrative]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 11 - Notes|Session Notes]]
+
 ## All NPCs and Powers
 
 - [[Elminster]]
@@ -150,6 +155,7 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Genealogy of the Coronals]]
 - [[Visitors Received with Honour]]
 - [[Hall of Scrolls Primer]]
+- [[Mantle of the Steward]]
 
 ## Lore and Handouts
 

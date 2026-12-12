@@ -17,5 +17,7 @@ The sacred pool [[Elminster]] sent [[Pug DAstibar|Pug D'Astibar]] to find, in a 
 
 The water is liquefied magic and must not touch skin. Pug began filling the [[Crystal Vials]] with Elminster's tongs and barely disturbed the surface. The chamber is where [[Othdrus the Blighted]] attacked.
 
-**Status:** Contested; a blighted beholder is fighting the escort here
+Once Othdrus was dead, the crystals in the walls glowed and a warm radiant light healed the whole escort, and the [[The Three Coronals|Coronals]] appeared among the statues to release them. [[Elminster]] later examined the water in the vials and found it ordinary, with no residual power; Othdrus said the spirit that had been in the pool had been moved by others. A vision seen through the [[Mantle of the Steward]] showed hooded figures at a black moon pool beneath the temple, waking something that spoke of reclaiming its throne.
+
+**Status:** Quiet; the beholder is dead and the pool's power is gone
 **First appears:** [[Session 10 - The Last Watch]]

@@ -89,3 +89,9 @@ One of the Sylvan folk, Mar usually works as a guide, helping others navigate th
 - Played by Pug's player as an NPC because her own player was away. Reached her new level at the end of the vigil.
 - Against [[Othdrus the Blighted]]: starry archer and Guiding Bolt, Jump on Ocreata, and resisted a Maddening Reflection by holding her will while the stars shone through the dark.
 - Her player noted this is likely her last session.
+
+## Session 11, The Steward of Myth Drannor
+
+- Her own player returned. Cast Jump on Ocreata and her Fount of Moonlight twice: the first conjured a pegasus that licked her, the second left her, Pug and Morwyn with a metallic sheen and made everything within 30 feet vulnerable to piercing damage.
+- Ran 40 feet across the open floor to heal Ripper after the disintegration blast, and healed the T. rex with her Chalice form.
+- Critical Guiding Bolt through her star map for 31 radiant, which lit the beholder for the others to finish.

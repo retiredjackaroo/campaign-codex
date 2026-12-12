@@ -102,3 +102,9 @@ The Knights, Sylvan Guard and outpost elves have their own long history together
 - Said he did not like underground places, sketched the spectral knights, and slept through part of the vigil.
 - Wanted to touch the pool because he had been told not to; Ocreata moved him back. Strummed his lute at the pool and drew [[Othdrus the Blighted]], which told him to stop.
 - Was levitated over the pool by a ray, caught by Pug's disk, and cast Yolande's Regal Presence.
+
+## Session 11, The Steward of Myth Drannor
+
+- His third-level Dissonant Whispers misfired, and his Faerie Fire was saved against twice; he gave Bardic Inspiration to Mar, Herschel and, as the last, Pug.
+- Took the beholder's water spout and moonbeam; his wild magic complaints led the GM to change tables.
+- Told Pug a bright silver mantle would be a poor fit for night work. Tried to lead Elminster's mock ritual and gave up as the table recited it out of time.

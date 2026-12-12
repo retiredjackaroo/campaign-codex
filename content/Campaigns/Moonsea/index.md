@@ -137,7 +137,7 @@ The party, exiled alongside Lord Hector's refugees at the Ring Islands, has been
 
 ![[Pugs side quest team.png]]
 
-**Pug's Side Quest: The Last Watch**: The escort kept the Argent Ward's all-night vigil beneath the temple, and Pug accepted the burden of remembrance from the three Coronals at the Moonstone Door. At the Pool of Radiance a blighted beholder attacked while he filled the vials, and the fight is still under way. The GM expects it to be the final session.
+**Pug's Side Quest: The Steward of Myth Drannor** (complete): The escort killed the blighted beholder Othdrus at the Pool of Radiance with the help of two polymorphed Tyrannosaurus rexes, and the three Coronals made Pug the Steward of Myth Drannor, giving him a mantle that holds the whole memory of the city. Elminster found the water ordinary, and a vision showed something in the moon pool waking to reclaim its throne. Pug has been sent to warn Phlan.
 
 ➡️ [[Sessions/Chapter 11/Pugs Side Quest/index|Enter Pug's Side Quest]]
 

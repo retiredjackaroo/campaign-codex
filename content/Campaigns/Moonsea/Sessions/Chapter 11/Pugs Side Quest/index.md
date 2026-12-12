@@ -5,8 +5,8 @@ aliases:
   - Pug's Side Quest Homepage
 continueStory:
   label: Moonsea side quest
-  title: The Last Watch
-  summary: Pug has accepted the burden of remembrance, and a blighted beholder now attacks at the Pool of Radiance.
+  title: The Steward of Myth Drannor
+  summary: Othdrus the Blighted is dead, Pug is the Steward of Myth Drannor, and he has gone to warn Phlan that Tyranthraxus is stirring.
   card: pug
   href: ./campaigns/moonsea/sessions/chapter-11/pugs-side-quest/
   ariaLabel: Continue Pug's Side Quest
@@ -24,7 +24,7 @@ Home page for Pug's Side Quest, "Escort to Myth Drannor." This page always refle
 
 ## Where We Are Now
 
-The escort went down the stair beneath the altar into the [[Crypt of the Argent Ward]], where 24 spectral knights bowed and the party kept the knights' all-night vigil. The last touch opened a way down to [[The Moonstone Door]], where [[The Three Coronals]] asked [[Pug DAstibar|Pug D'Astibar]] to accept the burden of remembrance. He did, and the door opened onto the [[Pool of Radiance]]. While Pug filled the [[Crystal Vials]], [[Morwyn Sabbath]]'s lute playing drew down [[Othdrus the Blighted]], a corrupted beholder. The fight is still under way, with the beholder dragged to the floor and [[Ripper]] clinging to its back. The GM calls it the final boss scene of the side quest.
+The escort killed [[Othdrus the Blighted]] at the [[Pool of Radiance]]. [[Pug DAstibar|Pug D'Astibar]] polymorphed [[Ocreata]] and then [[Ripper]] into Tyrannosaurus rexes, and [[Herschel Blackroot]] drove the killing blow into its brain. [[The Three Coronals]] released the escort from their watch and named Pug the Steward of Myth Drannor, giving him the [[Mantle of the Steward]], which holds the whole memory of the city. The escort carried the [[Crystal Vials]] to [[Elminster]] in [[Shadowdale]], who found the water ordinary. Using the mantle, Pug saw something wake in the moon pool and take a throne for itself, and Elminster sent him off to warn [[Phlan]]. This was the final session of the side quest.
 
 ## Hall of Fame
 
@@ -40,31 +40,31 @@ The escort went down the stair beneath the altar into the [[Crypt of the Argent 
 | Chapter 11, Side Quest, Session 8  | The whole escort answered the Heartstone of the Mythal together: Pug's magic, Herschel's spores, Ripper's understanding, Mar's restored streams, Ocreata's kneeling oath and Morwyn's song slowed its decline, and the Heartstone named Pug the Keeper of Memory. See [[Session 8 - Keeper of Memory\|the full session]].           | Herschel tried to explain the star stone by recalling a travelling salesman's "moving pictures" on a roll of 5 Intelligence. Ripper asked what he was yapping about; Herschel conceded you had to be there. See [[Session 8 - Keeper of Memory\|the full session]].                                          |
 | Chapter 11, Side Quest, Session 9  | [[Mar]] rolled a natural 20 at the temple altar and found the faded inscription on its centre bowl: _What you seek cannot be taken. It must be offered._ Her reading turned the escort's offerings of Duty, Sacrifice, Wisdom and Memory into the stair beneath the altar. See [[Session 9 - The First Curator\|the full session]]. | [[Morwyn Sabbath]] tried to sign his name in _Visitors Received with Honour_; the book slammed shut, every lectern turned on him, and he declared it racist against elves, then slept through the rest of the session, including the stair opening. See [[Session 9 - The First Curator\|the full session]]. |
 | Chapter 11, Side Quest, Session 10 | [[Herschel Blackroot]] cast Grasping Vine at the pool's edge: a beanstalk-sized vine wrapped the beholder's lowest eyestalk and hauled the floating Othdrus out of the air to bounce on the floor. See [[Session 10 - The Last Watch\|the full session]].                                                                           | [[Morwyn Sabbath]] strummed his lute at full volume beside the most sacred pool in Myth Drannor and woke a beholder, which arrived with two eyestalks plugged into its ears: “Stop that dreadful music.” See [[Session 10 - The Last Watch\|the full session]].                                              |
+| Chapter 11, Side Quest, Session 11 | Pug polymorphed [[Ocreata]] into a Tyrannosaurus rex with 136 temporary hit points; the dinosaur bit [[Othdrus the Blighted]] and dragged it out of the air. Ripper's own T. rex then tore half its face off, and [[Herschel Blackroot]] finished it. See [[Session 11 - The Steward of Myth Drannor\|the full session]].           | Blinded and polymorphed, Ocreata the T. rex ran straight into the cavern wall, then tried to roar intimidatingly and produced only “eh, eh, eh, eh, eh.” Herschel wet himself laughing. See [[Session 11 - The Steward of Myth Drannor\|the full session]].                                                  |
 
-## Latest Session (Session 10)
+## Latest Session (Session 11)
 
-- [[Session 10 - The Last Watch|The Narrative]]
-- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - Notes|Session Notes]]
+- [[Session 11 - The Steward of Myth Drannor|The Narrative]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 11 - Notes|Session Notes]]
 
-For Sessions 1–9, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side Quest Archive]].
+For Sessions 1–10, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side Quest Archive]].
 
 ## NPCs, Companions and Creatures This Session
 
-- [[Othdrus the Blighted]]
+- [[Othdrus the Blighted]] (slain)
 - [[The Three Coronals]]
 - [[Denlor]] (as a spectre summoned by Pug)
-- [[Elminster]] (his vials and tongs)
+- [[Elminster]]
 
 ## Locations This Session
 
-- [[Temple of Sehanine Moonbow]]
-- [[Crypt of the Argent Ward]]
-- [[The Moonstone Door]]
 - [[Pool of Radiance]]
+- [[Shadowdale]]
+- [[Phlan]] (named as Pug's destination)
 
 ## Factions This Session
 
-- [[Argent Ward]]
+- [[Cult of the Dragon]] (named by Othdrus)
 
 ## Side Quest Cast
 
@@ -93,17 +93,17 @@ For Sessions 1–9, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side Q
 - [[Genealogy of the Coronals]]
 - [[Visitors Received with Honour]]
 - [[Hall of Scrolls Primer]]
+- [[Mantle of the Steward]]
 
 ## Loose Ends
 
-- The fight with [[Othdrus the Blighted]] is unfinished. The beholder is near the floor at the back of the chamber with Ripper on its back; Ocreata cannot heal until the end of his next turn.
-- The six [[Crystal Vials]] are still being filled, and the pool's water must not touch Pug.
-- Pug accepted the burden of remembrance and promised to return and stand where the Coronals stood if another darkness rises.
-- The beholder said it could see and hear the city in Pug. What the blight is, and whether it is the darkness the Coronals feared, is not yet known.
-- [[Kjeorn]] is bound as [[The Binder of Long Memory]]'s shade. Pug has vowed to research a way to recover him.
+- Pug saw a presence in the moon pool beneath the temple, surrounded by hooded figures, speak of reclaiming its throne. He took it for Tyranthraxus, freed by the Cult of the Dragon, and left to warn [[Phlan]].
+- Whether Othdrus's blight was a symptom of this is not stated.
+- The [[Crystal Vials]] hold water that [[Elminster]] found to be ordinary.
+- [[Kjeorn]] is bound as [[The Binder of Long Memory]]'s shade. The Coronals said a scroll with the right spell exists, and that the devil's body must be destroyed; the plan is not yet worked out.
 - The missing pages of the [[Genealogy of the Coronals]] and the third Coronal's unnamed uncle remain unexplained. The third tomb place in the crypt is empty.
 - Denlor's spell components still needed: two more teleportation-circle stones and a giant eagle's feather.
-- The GM expects this to be the final session of the side quest.
+- This was the final session of the side quest. The table returns to the main Moonsea campaign next.
 
 ## Back to the Main Campaign
 

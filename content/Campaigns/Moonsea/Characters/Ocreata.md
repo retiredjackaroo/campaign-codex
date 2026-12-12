@@ -67,3 +67,10 @@ Ocreata wears ancient, torn armour and fights with a glaive. Long survival in th
 - At the [[Pool of Radiance]], stood guard over Pug and walked up with him. Threw javelins at [[Othdrus the Blighted]]: one bounced off, one crit into its mouth for 15 and slowed it. Used his new feature to reroll a failed Wisdom save against an eye ray.
 - Took 28 from the beholder's corruption ray and could not heal until after his next turn. Threw a crowbar and missed by ten feet. Was jumped with Mar's Jump spell.
 - Joked that he would not defend Morwyn's music.
+
+## Session 11, The Steward of Myth Drannor
+
+- Jumped (Mar's spell) onto Othdrus's head, used Action Surge and struck with his glaive. The beholder's disintegration blast threw him into the wall at 15 of 94 hit points, one boot left behind.
+- Failed the Polymorph save on purpose and fought as a Tyrannosaurus rex: bit the beholder for 29 and 33, grappled it with his legs and dragged it to the floor, then dropped out of the form with one hit point. Blinded, he ran into a wall and roared a weak “eh, eh, eh.”
+- Asked, when the Coronals released the escort, to go on with his companions to recover [[Kjeorn]], and was told a scroll and the destruction of the devil's body would be needed.
+- Pug now holds the whole city's memory, and so everything Ocreata has done. He hopes it is mostly the bloopers.

@@ -7,7 +7,7 @@ aliases:
 tags:
   - pc
   - party
-status: In Myth Drannor; Keeper of Memory, fighting a blighted beholder at the Pool of Radiance beneath the temple
+status: Steward of Myth Drannor and Keeper of Memory; sent from Shadowdale to warn Phlan
 dg-publish: true
 publish: true
 ---
@@ -16,7 +16,7 @@ publish: true
 
 A wizard who worked at [[Mantors Library|Mantor's Library]] under [[Cassra Brandywine]]. He stayed behind in [[Phlan]] when the main party departed, then his personal business carried him through Shadowdale and physically into [[Myth Drannor]] with a separate escort. Currently level 7.
 
-**Status:** In Myth Drannor at the Pool of Radiance beneath the Temple of Sehanine Moonbow; Keeper of Memory, in a fight with Othdrus the Blighted<br>
+**Status:** Steward of Myth Drannor and Keeper of Memory, wearing the [[Mantle of the Steward]]; sent by Elminster from Shadowdale to warn Phlan<br>
 **First appears:** [[Chapter 11 - Episode 1 - Session 1 The Silver Pyramid]]
 
 ## Side quest: escort to Myth Drannor
@@ -98,3 +98,10 @@ Pug's "personal business" turned out to involve [[Elminster]] and [[Shadowdale]]
 - Accepted the burden of remembrance from [[The Three Coronals]] at [[The Moonstone Door]]: to preserve and teach, not rule or command, and to stand with the Coronals' watch if another darkness rises.
 - At the [[Pool of Radiance]], told the party the water is liquefied magic and began filling the [[Crystal Vials]] with Elminster's tongs.
 - Against [[Othdrus the Blighted]]: cast Tensor's Floating Disk under the levitating Morwyn, summoned the spectre of [[Denlor]], threw Melf's Minute Meteors for 12 and was thrown to the floor by a gravity beam. Learned Haste in the level-up.
+
+### Session 11, The Steward of Myth Drannor
+
+- Finished the fight with [[Othdrus the Blighted]]: Melf's Minute Meteors through [[Denlor]]'s spectre, a thunder-Fireball aimed under the beholder to spare Ripper, and Polymorph, first on [[Ocreata]] (a T. rex with 136 temporary hit points) and then on [[Ripper]].
+- Walked up to the three Coronals, who released the escort from their watch, and accepted the title **Steward of Myth Drannor** and the [[Mantle of the Steward]]. He now holds the whole memory of the city. He asked whether he knew everything Ocreata had done, and did.
+- Carried the [[Crystal Vials]] to [[Elminster]], who tricked the party into a mock ritual and then found the water ordinary. Told Elminster what [[Othdrus the Blighted]] had said about the spirit being moved.
+- Used the mantle's lore bonus to look back at the moon pool beneath the temple and saw hooded figures kneeling before something that spoke of reclaiming its throne. Concluded it was Tyranthraxus and went to warn [[Phlan]]; Elminster teleported him away.

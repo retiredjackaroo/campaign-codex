@@ -25,5 +25,7 @@ The last Coronal spoke for them. He told [[Pug DAstibar|Pug D'Astibar]] that eve
 
 The last Coronal is the young ruler whose coronation Pug saw at the [[Temple of Sehanine Moonbow]] and who knelt his vigil in the [[Crypt of the Argent Ward]]. Names are not given for any of the three.
 
-**Status:** Released from their watch; dispersed after the door opened
+After the beholder was killed, they appeared again among the statues at the [[Pool of Radiance]], thanked the escort, said the watch might end and there was no longer any need to guard the city, and had the first Coronal give [[Pug DAstibar|Pug]] the title Steward of Myth Drannor and the [[Mantle of the Steward]].
+
+**Status:** Released from their watch; made Pug the Steward of Myth Drannor
 **First appears:** [[Session 10 - The Last Watch]]
