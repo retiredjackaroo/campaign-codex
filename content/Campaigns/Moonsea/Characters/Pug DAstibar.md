@@ -14,10 +14,20 @@ publish: true
 
 ![[Pug DAstibar.jpg]]
 
-A wizard who worked at [[Mantors Library|Mantor's Library]] under [[Cassra Brandywine]]. He stayed behind in [[Phlan]] when the main party departed, then his personal business carried him through Shadowdale and physically into [[Myth Drannor]] with a separate escort. Currently level 7.
+A wizard who worked at [[Mantors Library|Mantor's Library]] under [[Cassra Brandywine]]. He stayed behind in [[Phlan]] when the main party departed, then his personal business carried him through Shadowdale and physically into [[Myth Drannor]] with a separate escort. Level 8: he was level 7 at the start of Chapter 11 and rose a level at the end of the Argent Ward's vigil in Session 10 (the GM did not confirm every new level).
+
+The side quest ended with Pug named the **Steward of Myth Drannor**. He now carries the whole memory of the city and is on his way back to warn Phlan about Tyranthraxus.
 
 **Status:** Steward of Myth Drannor and Keeper of Memory, wearing the [[Mantle of the Steward]]; sent by Elminster from Shadowdale to warn Phlan<br>
 **First appears:** [[Chapter 11 - Episode 1 - Session 1 The Silver Pyramid]]
+
+## Where he stands after the side quest
+
+- **Titles:** Keeper of Memory, from the [[Heartstone of the Mythal]] (Session 8); Steward of Myth Drannor, from [[The Three Coronals]] (Session 11).
+- **Mantle of the Steward:** +2 Intelligence, a stronger History bonus, every form of Elvish, a memory echo of old places, a sense for the state of a Mythal, and the complete history of Myth Drannor in his mind. See [[Mantle of the Steward]] for the full list.
+- **Promises:** to preserve and teach rather than rule; to stand where the Coronals stood if another darkness rises; to keep the city's memory and tell the world its lessons; to find a way to free [[Kjeorn]] from [[The Binder of Long Memory]].
+- **The warning:** through the mantle he saw hooded figures at the moon pool waking something that means to reclaim its throne. He believes it is Tyranthraxus, the spirit [[Wren OThe Blade|Wren O'The Blade]]'s company defeated beneath [[Phlan]] but never destroyed. [[Elminster]] sent him to warn the city.
+- **Still carrying:** the [[Silver Brooch]], a [[Great Way Circle Stone]], the [[Observatory Apprentices Journal|apprentice's journal]] and his [[Hall of Scrolls Primer|primer]]. For [[Denlor]]'s unfinished spells he has water from a Mythal city and one circle stone, and still needs two more circle stones and a giant eagle's feather. The vials of pool water were last seen on Elminster's kitchen table; he found the water ordinary.
 
 ## Side quest: escort to Myth Drannor
 

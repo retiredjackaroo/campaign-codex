@@ -16,3 +16,7 @@ Six crystal vials in a blue velvet case with silver runes, given to [[Pug DAstib
 **First appears:** [[Session 1 - Escort to Myth Drannor - Narrative]]
 
 At the [[Pool of Radiance]] in [[Session 10 - The Last Watch]], [[Pug DAstibar|Pug D'Astibar]] began filling them with Elminster's tongs, since the water must not touch skin. A blighted beholder interrupted him.
+
+The escort carried the filled vials back to Shadowdale in [[Session 11 - The Steward of Myth Drannor]]. Elminster examined them on his kitchen table and found no enchantment or residual power: whatever once dwelt in the pool had already gone, and the water was ordinary.
+
+**Status:** With Elminster at his tower in Shadowdale; the water is ordinary
