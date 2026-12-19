@@ -55,6 +55,7 @@ For Sessions 1–10, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side 
 - [[The Three Coronals]]
 - [[Denlor]] (as a spectre summoned by Pug)
 - [[Elminster]]
+- [[Wren OThe Blade|Wren O'The Blade]] (in the Tyranthraxus story)
 
 ## Locations This Session
 
@@ -64,7 +65,7 @@ For Sessions 1–10, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side 
 
 ## Factions This Session
 
-- [[Cult of the Dragon]] (named by Othdrus)
+- [[Cult of the Dragon]] (linked by the party to the pool's lost power)
 
 ## Side Quest Cast
 
@@ -100,7 +101,7 @@ For Sessions 1–10, see the [[Sessions/Chapter 11/Pugs Side Quest/Archive|Side 
 - Pug saw a presence in the moon pool beneath the temple, surrounded by hooded figures, speak of reclaiming its throne. He took it for Tyranthraxus, freed by the Cult of the Dragon, and left to warn [[Phlan]].
 - Whether Othdrus's blight was a symptom of this is not stated.
 - The [[Crystal Vials]] hold water that [[Elminster]] found to be ordinary.
-- [[Kjeorn]] is bound as [[The Binder of Long Memory]]'s shade. The Coronals said a scroll with the right spell exists, and that the devil's body must be destroyed; the plan is not yet worked out.
+- [[Kjeorn]] is bound as [[The Binder of Long Memory]]'s shade. The Coronals spoke of a scroll holding the right spell and of destroying the devil's body; the plan is not yet worked out.
 - The missing pages of the [[Genealogy of the Coronals]] and the third Coronal's unnamed uncle remain unexplained. The third tomb place in the crypt is empty.
 - Denlor's spell components still needed: two more teleportation-circle stones and a giant eagle's feather.
 - This was the final session of the side quest. The table returns to the main Moonsea campaign next.

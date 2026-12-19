@@ -41,6 +41,8 @@ The complete cumulative record for the campaign: every session, every NPC, every
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 9 - Notes|Session 9 - Notes]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - The Last Watch|Session 10 - The Last Watch]]
 - [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 10 - Notes|Session 10 - Notes]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 11 - The Steward of Myth Drannor|Session 11 - The Steward of Myth Drannor]]
+- [[Campaigns/Moonsea/Sessions/Chapter 11/Pugs Side Quest/Session 11 - Notes|Session 11 - Notes]]
 
 Full side-quest record: [[Sessions/Chapter 11/Pugs Side Quest/Archive|Pug's Side Quest Archive]]
 

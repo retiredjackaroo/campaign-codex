@@ -82,5 +82,5 @@ Character concept based on Jackson Lamb (the fictional Slough House spymaster). 
 
 - Cast Blight at 4th level (14 necrotic), Blindness/Deafness (the beholder rolled a natural 20) and Chill Touch (12 necrotic). Was bitten at by the beholder, which rolled a natural 1 and bit its own tongue.
 - Wild Shaped into a giant eagle, flew to the gap beneath the ceiling and hovered above Othdrus while it spoke. Rolled a natural 20 on a Dexterity save against its disintegration ray and took 21.
-- Returned to elf form on its head and struck the killing blow: his Shillelagh staff lodged in its face, and the GM narrated him driving his cordyceps down into its brain.
+- Returned to elf form on its head and struck the killing blow, driving his Shillelagh staff through its ruined face into its brain and leaving it lodged there.
 - Wet himself laughing at Ocreata's roar.

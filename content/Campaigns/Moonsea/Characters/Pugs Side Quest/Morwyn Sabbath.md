@@ -105,6 +105,6 @@ The Knights, Sylvan Guard and outpost elves have their own long history together
 
 ## Session 11, The Steward of Myth Drannor
 
-- His third-level Dissonant Whispers misfired, and his Faerie Fire was saved against twice; he gave Bardic Inspiration to Mar, Herschel and, as the last, Pug.
+- His third-level Dissonant Whispers misfired, his Faerie Fire was saved against twice, and Yolande's Regal Presence met a save and psychic immunity; he gave Bardic Inspiration to Mar, Herschel and, as the last, Pug.
 - Took the beholder's water spout and moonbeam; his wild magic complaints led the GM to change tables.
 - Told Pug a bright silver mantle would be a poor fit for night work. Tried to lead Elminster's mock ritual and gave up as the table recited it out of time.

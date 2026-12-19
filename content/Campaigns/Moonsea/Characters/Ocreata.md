@@ -72,5 +72,6 @@ Ocreata wears ancient, torn armour and fights with a glaive. Long survival in th
 
 - Jumped (Mar's spell) onto Othdrus's head, used Action Surge and struck with his glaive. The beholder's disintegration blast threw him into the wall at 15 of 94 hit points, one boot left behind.
 - Failed the Polymorph save on purpose and fought as a Tyrannosaurus rex: bit the beholder for 29 and 33, grappled it with his legs and dragged it to the floor, then dropped out of the form with one hit point. Blinded, he ran into a wall and roared a weak “eh, eh, eh.”
-- Asked, when the Coronals released the escort, to go on with his companions to recover [[Kjeorn]], and was told a scroll and the destruction of the devil's body would be needed.
+- Asked, when the Coronals released the escort, to go on with his companions to recover [[Kjeorn]], and heard the Coronals speak of a scroll and of destroying the devil's body.
+- On one hit point at the end, sat on the stairs holding himself together until the Coronals' light healed everyone.
 - Pug now holds the whole city's memory, and so everything Ocreata has done. He hopes it is mostly the bloopers.

@@ -95,6 +95,7 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Lady Veleth Moonvoice]]
 - [[Othdrus the Blighted]]
 - [[The Three Coronals]]
+- [[Wren OThe Blade|Wren O'The Blade]]
 
 ## All Locations
 
@@ -120,6 +121,7 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Crypt of the Argent Ward]]
 - [[The Moonstone Door]]
 - [[Pool of Radiance]]
+- [[Phlan]]
 
 ## All Factions
 
@@ -127,6 +129,7 @@ For the wider campaign, see the [[Campaigns/Moonsea/Archive|main campaign Archiv
 - [[Knights of Myth Drannor]]
 - [[Sylvan Guard]]
 - [[Argent Ward]]
+- [[Cult of the Dragon]]
 
 ## Side Quest Cast
 

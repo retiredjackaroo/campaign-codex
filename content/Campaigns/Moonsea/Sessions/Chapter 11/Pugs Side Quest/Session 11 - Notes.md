@@ -23,8 +23,8 @@ The escort finished the fight with [[Othdrus the Blighted]] at the [[Pool of Rad
 ## Othdrus the Blighted, Rounds 3 to End
 
 - Started with Othdrus about 30 feet in the air; Herschel's Grasping Vine was still up from Session 10.
-- Legendary actions and rays seen: water spouts from the pool (Dexterity save; Ocreata prone and 6 force, Herschel and Morwyn 3 force); a psychic pulse from the central eye (Ripper, Intelligence save, 7 psychic); moonbeam (29 radiant and blinded on the T. rex); moonfire; corruption (22 necrotic, no healing until end of next turn); gravity beam (Strength save, thrown 30 feet); disintegration (Ocreata, then Ripper for 45 force; non-magical gear destroyed; a Session 10 ruling: this version cannot instantly destroy a creature).
-- Anti-caster notes from the table: Othdrus is resistant or immune to a lot of the party's spells: Melf's Minute Meteors (fire) mostly shrugged off, Blindness/Deafness (it rolled a natural 20), poison and psychic immunity. It has an emanation that can force a Wisdom save for 46 psychic and prone (the GM's ruling when used; detail in the transcript is unclear).
+- Legendary actions and rays seen: water spouts from the pool (Dexterity save; Ocreata prone and 6 force, Herschel and Morwyn 3 force); a psychic pulse from the central eye (Ripper, Intelligence save, 7 psychic); moonbeam (29 radiant and blinded on the T. rex); moonfire; corruption (22 necrotic, no healing until end of next turn); gravity beam (Strength save, thrown 30 feet); disintegration (Ocreata; Ripper for 45 force; then the pinned T. rex for 40, ending the Polymorph; non-magical gear destroyed; the GM ruled this session that this version cannot instantly destroy a creature).
+- Anti-caster notes from the table: Othdrus shrugged off most of the party's spells. Melf's Minute Meteors (fire) seemed to be resisted, it rolled a natural 20 against Blindness/Deafness, and the GM read out immunity to poison and psychic damage, which cancelled Ripper's Ray of Sickness and Morwyn's Yolande's Regal Presence.
 - **Wild magic**: every spell triggered a percentile roll. After Morwyn's Dissonant Whispers went wrong, the GM moved the table to the ordinary Wild Magic Surge table. Results this session: Mar's Fount of Moonlight conjured a pegasus that licked her; a second cast gave Pug, Mar and Morwyn a metallic sheen and made everything within 30 feet vulnerable to piercing for a minute.
 
 ### Round 3 (as far as it could be recorded)
@@ -32,7 +32,7 @@ The escort finished the fight with [[Othdrus the Blighted]] at the [[Pool of Rad
 | Character | Action                                                                                                                                                                                                                                     |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Ocreata   | Jump (cast by Mar) and a javelin: missed. Later: ran, jumped and dashed onto the beholder, Action Surge, glaive for 17, second attack grazed for 4. Disintegration blast knocked him prone with 15 of 94 hit points.                       |
-| Morwyn    | Dissonant Whispers (3rd level): misfired. Faerie Fire: the beholder saved. Bardic Inspiration to Mar.                                                                                                                                      |
+| Morwyn    | Dissonant Whispers (3rd level): misfired. Faerie Fire twice: saved both times. Yolande's Regal Presence (4d6 psychic and prone): saved, and immune to psychic. Bardic Inspiration to Mar, Herschel and Pug.                                |
 | Mar       | Fount of Moonlight (pegasus; later the metallic effect), then Starry Archer, which missed. Shillelagh. Cure Wounds (3rd) on Ripper, with a Chalice-form heal on the T. rex. Guiding Bolt via the star map: critical, 31 radiant, then hid. |
 | Pug       | Melf's Minute Meteors via Denlor (8 fire, then the last two). Thunder-Fireball under the beholder (13 thunder, then 16). Polymorph on Ocreata at 4th level: Tyrannosaurus rex with 136 temporary hit points. Polymorph on Ripper later.    |
 | Ripper    | Hunter's Mark, attacks for 8 and 6+2 force. Climbed onto the T. rex and the beholder, Magic Weapon, stabbing for 10 and 14. Prowling Retribution reaction. Ray of Sickness, poison: no effect. Then a T. rex herself.                      |
@@ -41,7 +41,7 @@ The escort finished the fight with [[Othdrus the Blighted]] at the [[Pool of Rad
 ### Ocreata as a Tyrannosaurus rex
 
 - Ocreata's player chose to fail the Polymorph save; he kept his own hit points and gained 136 temporary hit points as a Huge beast.
-- Moonbeam: 29 radiant and blinded. Corruption and bites: 16 piercing and 7 psychic from a bite while prone. Opportunity attack bite for 29, then a leap and bite for 33 and a grapple that dragged the beholder to the ground (12 falling damage). He dropped out of the form with one hit point.
+- Moonbeam: 29 radiant and blinded. Corruption and bites: 16 piercing and 7 psychic from a bite while prone. Opportunity attack bite for 29, then a leap and bite for 33 and a grapple that dragged the beholder to the ground (12 falling damage). A disintegration ray on the pinned dinosaur (40 force, Dexterity save at disadvantage) ended the form and left him on one hit point.
 - The T. rex's own roar, after running into a wall blinded, failed to intimidate anyone.
 
 ### Death of Othdrus
@@ -54,14 +54,14 @@ The escort finished the fight with [[Othdrus the Blighted]] at the [[Pool of Rad
 
 - Said he had been there seven centuries, bothering no one. Visitors were rare. The last group made a deal and gave it kobolds to eat.
 - Said the spirit was no longer there: “The others came and moved it.”
-- Pug and Mar recalled Tyranthraxus (see Flags): a spirit that took the form of a dragon and the Pool of Radiance beneath Phlan, once defeated but never destroyed, and the Cult of the Dragon's interest in Myth Drannor.
+- History checks (Pug with advantage; Morwyn and Mar also knew it) recalled Tyranthraxus (see Flags): a spirit that took the form of a dragon and mastered the Pool of Radiance beneath Phlan, defeated by [[Wren OThe Blade|Wren O'The Blade]]'s party but never destroyed. Records also told of the Cult of the Dragon's interest in Myth Drannor.
 - The party did not accept any bargain.
 
 ## The Coronals
 
 - The spectral figures of [[The Three Coronals]] appeared among the statues around the chamber and called the escort forward.
 - They thanked the escort, said they had fulfilled their obligation to Myth Drannor, told them to return to their orders and say the watch might end because there was no longer need to guard the city, and said most of what they had known was gone. They could leave the city and begin again.
-- Ocreata asked to go with his new companions to recover their friend ([[Kjeorn]]). The Coronals answered that a scroll with the right spell could be found, or the devil's body here could be destroyed first and the scroll used afterwards (see Flags).
+- Ocreata asked to go with his new companions to recover their friend ([[Kjeorn]]). The Coronals spoke of a scroll holding the right spell and of destroying the devil's body; how the two fit together was not clear (see Flags).
 - The first Coronal bestowed the title **Steward of Myth Drannor** on Pug and tied the [[Mantle of the Steward]] on his shoulders.
 
 ## The Mantle of the Steward
@@ -93,7 +93,7 @@ See [[Mantle of the Steward]] for the full list of properties as the GM read the
 - **“Kobolds”**: Othdrus's words were transcribed as “cobalt”. Kobolds are assumed.
 - **Herschel's killing blow**: the staff lodged in the face, but the GM narrated him striking with his “cordyceps”. It is unclear whether this is a weapon, a spore growth or a transcription error. Left as the GM said it.
 - **Ocreata's disintegration**: the GM first described him vanishing with a boot left behind, then ruled he was thrown against the wall. Recorded as knocked prone and thrown, with 15 of 94 hit points.
-- **Morwyn's turn**: the exact spell and the Wisdom-save ruling about the beholder's emanation (46 psychic) are not clear in the audio.
+- **Wren O'The Blade**: the audio gives “Ren and his party, Reno the Blade”. Linked to the existing Phlan hero who led the company against Yarish; confirm he is meant here.
 - **Kjeorn's remedy**: the Coronals' words about the scroll and the devil's body were garbled. The transcript mentions a chain devil and a scroll; the plan is not confirmed.
 - **Elminster's last words** to the escort were not audible; the destination of Pug's teleport was not said. Phlan is inferred from Pug's decision.
 - **The Lord Steward**: Pug's player said “the Lord Steward warned me about this”. Not recorded as a person; possibly the Lord Sage.
